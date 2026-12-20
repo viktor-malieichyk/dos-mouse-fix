@@ -22,6 +22,6 @@ cp README.md "$tmp/"
 mv "$tmp/DOS-Mouse-Fix.zip" out/
 if [ -d "out/$app" ]; then mv "out/$app" "$tmp/previous.app"; fi
 mv "$tmp/$app" out/
-python3 -c 'import shutil, sys; shutil.rmtree(sys.argv[1])' "$tmp"
+find "$tmp" -delete
 trap - EXIT
 echo "Built out/DOS-Mouse-Fix.zip"

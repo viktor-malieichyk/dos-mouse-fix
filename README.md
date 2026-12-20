@@ -28,4 +28,4 @@ A game update or file verification can remove the patch. Click **Refresh** to ch
 
 ## Build
 
-On a Mac with Xcode command line tools and Python 3, run `./build.sh`. The script creates the universal app and `out/DOS-Mouse-Fix.zip`. Python is used only to clean up the temporary build directory.
+On a Mac with Xcode Command Line Tools, run `./build.sh`. The script creates the universal app and `out/DOS-Mouse-Fix.zip`.
